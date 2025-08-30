@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shanthipriya SP — Portfolio</title>
+  <meta name="description" content="Shanthipriya SP — Data Science Portfolio" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header>
+    <nav>
+      <div class="logo">Shanthipriya SP</div>
+      <div class="menu">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Hello, I'm <span class="highlight">Shanthipriya SP</span></h1>
+        <p class="subtitle">Aspiring Data Scientist & Computer Science Student</p>
+        <p>Exploring datasets, building beginner-friendly projects, and learning how to apply data science in real-world problems.</p>
+        <a href="#contact" class="btn">Get in Touch</a>
+      </div>
+      <div class="hero-photo">
+        <img src="shanthi.jpg" alt="Shanthipriya SP">
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>I am currently pursuing a degree in Data Science with Computer Science. I enjoy solving problems with Python, working with data in Excel/SQL, and creating visualizations to make insights clear.</p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill"><strong>Python</strong><span>Basics, Pandas, Numpy</span></div>
+        <div class="skill"><strong>SQL</strong><span>Queries, Data Retrieval</span></div>
+        <div class="skill"><strong>Excel</strong><span>Formulas, Charts</span></div>
+        <div class="skill"><strong>Visualization</strong><span>Matplotlib, Excel</span></div>
+        <div class="skill"><strong>HTML & CSS</strong><span>Basic Web Pages</span></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li>
+          <h3>B.Sc Data Science with Computer Science</h3>
+          <p>Prince Shri Venkateshwara Arts and Science College — 2025</p>
+        </li>
+        <li>
+          <h3>12th Standard</h3>
+          <p>State Board — 80% — 2024</p>
+        </li>
+        <li>
+          <h3>10th Standard</h3>
+          <p>State Board — All Pass — 2022</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Student Data Analysis</h3>
+          <p>Cleaned and visualized student dataset using Python and Excel.</p>
+        </div>
+        <div class="card">
+          <h3>Basic Portfolio Website</h3>
+          <p>Created a responsive personal portfolio using HTML and CSS.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>If you'd like to collaborate on beginner-level data projects, reach out!</p>
+      <ul>
+        <li>Email: <a href="mailto:shanthi.ds@princescience.in">shanthi.ds@princescience.in</a></li>
+        <li>Phone: <a href="tel:+919344360907">+91 9344360907</a></li>
+        <li>Location: India</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="y"></span> Shanthipriya SP · Data Science × Computer Science</p>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
